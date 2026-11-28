@@ -664,3 +664,9 @@ Održavaju se 3 termina odbrane projekta:
 1. Janurasko-februarskom ispitnom roku (max 60 bodova).
 2. Junsko-julskom ispitnom roku (max 60 bodova).
 3. Avgustovsko-septembarskom ispitnom roku (max 60 bodova).
+
+
+python -m venv .venv
+.\.venv\Scripts\python.exe -m pip install flask
+$env:PYTHONPATH = "$PWD\graph_explorer\src"
+.\.venv\Scripts\python.exe -c "from graph_explorer.app import main; main()"
