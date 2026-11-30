@@ -20,5 +20,5 @@ def create_app() -> Flask:
     return app
 
 
-def main() -> None:
+def main():
     create_app().run(debug=True)
