@@ -670,6 +670,8 @@ python -m venv .venv
 .\.venv\Scripts\python.exe -m pip install flask
 .\.venv\Scripts\python.exe -m pip install -e .\api -e .\platform -e .\demo_data_source -e .\demo_visualizer
 $env:PYTHONPATH = "$PWD\graph_explorer\src"
+ili
+set "PYTHONPATH=%CD%\graph_explorer\src"
 .\.venv\Scripts\python.exe -c "from graph_explorer.app import main; main()"
 
 .\.venv\Scripts\python.exe -m unittest discover -s platform\tests -v
