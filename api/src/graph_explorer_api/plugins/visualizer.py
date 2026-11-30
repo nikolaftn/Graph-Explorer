@@ -1,19 +1,22 @@
-"""Interface for plugins that render graphs."""
+"""Interface for plugins that visualize graphs."""
 
 from abc import ABC, abstractmethod
-from typing import Any
+
+from graph_explorer_api.models.graph import Graph
 
 
 class VisualizerPlugin(ABC):
-    """Base class for graph visualizer plugins."""
+
+    @property
+    @abstractmethod
+    def id(self) -> str:
+        raise NotImplementedError
 
     @property
     @abstractmethod
     def name(self) -> str:
-        """Human-readable plugin name."""
         raise NotImplementedError
 
     @abstractmethod
-    def render(self, graph: Any) -> Any:
-        """Render a graph using this visualizer."""
+    def render(self, graph: Graph) -> str:
         raise NotImplementedError
