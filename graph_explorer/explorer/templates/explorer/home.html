@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Graph Explorer</title>
+</head>
+<body>
+    
+    <section>
+        <p>Data Source: {{ source_name }}</p>
+        <p>Visualizer: {{ visualizer_name }}</p>
+    </section>
+    <main>    
+        {{graph_html|safe}}
+</main>
+</body>
+</html>
