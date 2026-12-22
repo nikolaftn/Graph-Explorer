@@ -1,0 +1,5 @@
+Django>=6.0,<6.1
+-e ./api
+-e ./platform
+-e ./demo_data_source
+-e ./demo_visualizer
