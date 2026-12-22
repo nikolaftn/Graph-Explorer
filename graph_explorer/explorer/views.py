@@ -6,6 +6,7 @@ from django.shortcuts import render
 from django.shortcuts import render, redirect
 from django.views.decorators.http import require_POST
 from django.http import Http404
+from django.contrib import messages
 
 
 
@@ -82,6 +83,63 @@ def close_workspace(request,workspace_id):
     return redirect("explorer:home")
 
 
+@require_POST
+def search_graph(request,workspace_id):
+    config=apps.get_app_config("explorer")
+    manager=config.workspace_manager
+
+    try:
+        workspace=manager.get_workspace(workspace_id)
+    except ValueError:
+        raise Http404("workspace does not exists")
+    
+    query=request.POST.get("query","").strip()
+
+    if not query:
+        messages.error(request,"Search query cannot be emty")
+        return redirect("explorer:home")
+    
+    workspace.search(query)
+
+    return redirect("explorer:home")
+
+@require_POST
+def filter_graph(request, workspace_id):
+    config = apps.get_app_config("explorer")
+    manager = config.workspace_manager
+
+    try:
+        workspace = manager.get_workspace(workspace_id)
+    except ValueError:
+        raise Http404("Workspace does not exist")
+
+    expression = request.POST.get("expression", "").strip()
+
+    if not expression:
+        messages.error(request, "Filter expression cannot be empty")
+        return redirect("explorer:home")
+
+    try:
+        workspace.filter(expression)
+    except ValueError as error:
+        messages.error(request, str(error))
+
+    return redirect("explorer:home")
+
+
+@require_POST
+def reset_graph(request,workspace_id):
+    config=apps.get_app_config("explorer")
+    manager=config.workspace_manager
+
+    try:
+        workspace=manager.get_workspace(workspace_id)
+    except ValueError:
+        raise Http404("Workspace does not exist")
+    
+    workspace.reset()
+    messages.success(request,"graph successfully reset")
+    return redirect("explorer:home")
 
 
 

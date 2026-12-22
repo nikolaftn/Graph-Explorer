@@ -10,6 +10,14 @@
         <h1>Graph Explorer</h1>
     </header>
 
+    {% if messages %}
+    {% for message in messages %}
+    <p class="{{message.tags}}">
+        {{message}}
+    </p>
+    {% endfor %}
+    {% endif %}
+
     <nav>
         {% for workspace in workspaces %}
         <div>
@@ -66,5 +74,40 @@
     <p>{{error}}</p>
     {% endif %}
     
+    {% if active_workspace %}
+    <form method="POST" action="{% url 'explorer:search_graph' active_workspace.id %}">
+        {% csrf_token %}
+
+        <label for="query">Search</label>
+        <input type="text" name="query" id="query" placeholder="Search nodes.." required>
+
+        <button type="submit"> Search</button>
+    </form>
+
+    <form method="POST" action="{% url 'explorer:filter_graph' active_workspace.id %}">
+        {% csrf_token %}
+
+        <label for="expression">Filter</label>
+        <input type="text" name="expression" id="expression" placeholder="age>=22">
+        <button type="submit">Filter</button>
+    </form>
+
+    <form method="POST" action="{% url 'explorer:reset_graph' active_workspace.id %}">
+        {% csrf_token %}
+        <button type="submit">Reset Graph</button>
+    </form>
+    <section>
+    <h3>Active operations</h3>
+
+    <ul>
+        {% for operation, value in active_workspace.operations %}
+            <li>{{ operation }}: {{ value }}</li>
+        {% empty %}
+            <li>No active operations</li>
+        {% endfor %}
+    </ul>
+</section>
+
+{% endif %}
 </body>
 </html>
