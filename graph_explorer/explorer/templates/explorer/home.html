@@ -6,13 +6,65 @@
     <title>Graph Explorer</title>
 </head>
 <body>
+    <header>
+        <h1>Graph Explorer</h1>
+    </header>
+
+    <nav>
+        {% for workspace in workspaces %}
+        <div>
+            <form action="{% url 'explorer:switch_workspace' workspace.id %}" method="POST">
+                {% csrf_token %}
+                <button type="submit">
+                    {{ workspace.name }} {{ forloop.counter }}
+
+                    {% if workspace.id == active_workspace.id %}
+                    (Active)
+                    {% endif %}
+                </button>
+            </form>
+            <form method="POST" action="{% url 'explorer:close_workspace' workspace.id %}">
+                {% csrf_token %}
+                <button type="submit">X</button>
+            </form>
+        </div>
+        {% empty %}
+        <p>No workspace available </p>
+        {% endfor %}
+    </nav>
     
-    <section>
-        <p>Data Source: {{ source_name }}</p>
-        <p>Visualizer: {{ visualizer_name }}</p>
-    </section>
-    <main>    
-        {{graph_html|safe}}
-</main>
+    <form  method="POST">
+        {% csrf_token %}
+        <label for="source">Source</label>
+        <select name="source_id" id="source">
+            {% for source in sources %}
+            <option value="{{source.id}}">
+                {{ source.name }}
+            </option>
+            {% endfor %}
+        </select>
+
+        <label for="visualizer"> Visualizer</label>
+        <select name="visualizer_id" id="visualizer">
+            {% for visualizer in visualizers %}
+            <option value="{{visualizer.id}}">
+                {{ visualizer.name }}
+            </option>
+            {% endfor %}
+        </select>
+
+        <button type="submit">Load Graph</button>
+    </form>
+
+    {% if graph_html %}
+    <main>
+        {{ graph_html|safe }}
+    </main>
+    {% endif %}
+
+    {% if error %}
+    <p>{{error}}</p>
+    {% endif %}
+    
 </body>
 </html>

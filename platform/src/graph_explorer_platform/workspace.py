@@ -1,5 +1,6 @@
 from graph_explorer_api.models.graph import Graph
 from copy import deepcopy
+from graph_explorer_platform.graph_service import GraphService
 
 
 

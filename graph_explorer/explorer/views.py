@@ -1,28 +1,89 @@
+from django.apps import apps
 from django.http import HttpResponse
 from graph_explorer_platform.plugin_manager import PluginManager
 from graph_explorer_platform.graph_service import GraphService
 from django.shortcuts import render
+from django.shortcuts import render, redirect
+from django.views.decorators.http import require_POST
+from django.http import Http404
 
 
 
 def home(request):
-    plugin_manager=PluginManager()
-    plugin_manager.discover_plugins()
+    config=apps.get_app_config("explorer")
+    plugin_manager=config.plugin_manager
 
-    source=plugin_manager.get_data_source("demo")
-    visualizer=plugin_manager.get_visualizer("demo")
+    workspace_manager=config.workspace_manager   
+ 
 
-    service=GraphService(source,visualizer)
+    sources=plugin_manager.get_data_sources()
+    visualizers=plugin_manager.get_visualizers()
 
-    graph_html=service.load(params={})
+
+
+
     
     context={
-        "graph_html":graph_html,
-        "source_name":source.name,
-        "visualizer_name":visualizer.name
+        "sources":sources,
+        "visualizers":visualizers,
+        "graph_html":None,
+        "error":None
     }
 
+    if request.method=="POST":
+        source_id=request.POST.get("source_id")
+        visualizer_id=request.POST.get("visualizer_id")
 
+        try:
+            source=plugin_manager.get_data_source(source_id)
+            visualizer=plugin_manager.get_visualizer(visualizer_id)
+        except KeyError:
+            context["error"]="Selected plugin does not exist"
+        else:
+            
+            service=GraphService(source,visualizer)
+            workspace=workspace_manager.create_workspace(source.name,service)
+            context["graph_html"]=workspace.load({})
+        
+    active_workspace=workspace_manager.get_active_workspace()
+
+    if active_workspace is not None and context["graph_html"]is None:
+        context["graph_html"]=active_workspace.render()
+    
+    context["workspaces"]=workspace_manager.get_all_workspaces()
+    context["active_workspace"]=active_workspace
 
     return render(request,"explorer/home.html",context)
+
+
+
+@require_POST
+def switch_workspace(request,workspace_id):
+    config=apps.get_app_config("explorer")
+    workspace_manager=config.workspace_manager
+
+    try:
+        workspace_manager.set_active_workspace(workspace_id)
+    except ValueError:
+        raise Http404("Workspace does not exist")
+    
+    return redirect("explorer:home")
+
+@require_POST
+def close_workspace(request,workspace_id):
+    config=apps.get_app_config("explorer")
+    workspace_manager=config.workspace_manager
+
+    try:
+        workspace_manager.remove_workspace(workspace_id)
+    except ValueError:
+        raise Http404("Workspace does not exist")
+    
+    return redirect("explorer:home")
+
+
+
+
+
+
 
