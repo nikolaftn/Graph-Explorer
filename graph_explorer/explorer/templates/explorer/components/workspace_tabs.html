@@ -1,0 +1,19 @@
+<nav class="workspace-tabs" aria-label="Workspaces">
+    {% for workspace in workspaces %}
+        <div class="workspace-tab">
+            <form method="post" action="{% url 'explorer:switch_workspace' workspace.id %}">
+                {% csrf_token %}
+                <button type="submit" {% if workspace.id == active_workspace.id %}aria-current="true"{% endif %}>
+                    {{ workspace.name }} {{ forloop.counter }}
+                    {% if workspace.id == active_workspace.id %}(Active){% endif %}
+                </button>
+            </form>
+            <form method="post" action="{% url 'explorer:close_workspace' workspace.id %}">
+                {% csrf_token %}
+                <button type="submit" aria-label="Close {{ workspace.name }} {{ forloop.counter }}">×</button>
+            </form>
+        </div>
+    {% empty %}
+        <p>Load a graph to create your first workspace.</p>
+    {% endfor %}
+</nav>

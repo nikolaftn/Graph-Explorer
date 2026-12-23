@@ -1,0 +1,20 @@
+<form class="plugin-form" method="post" action="{% url 'explorer:home' %}" enctype="multipart/form-data">
+    {% csrf_token %}
+    <label for="source">Data source</label>
+    <select name="source_id" id="source" required>
+        {% for source in sources %}
+            <option value="{{ source.id }}">{{ source.name }}</option>
+        {% endfor %}
+    </select>
+
+    <label for="visualizer">Visualizer</label>
+    <select name="visualizer_id" id="visualizer" required>
+        {% for visualizer in visualizers %}
+            <option value="{{ visualizer.id }}">{{ visualizer.name }}</option>
+        {% endfor %}
+    </select>
+
+    <label for="file">File (required for JSON)</label>
+    <input type="file" id="file" name="file" accept=".json,application/json">
+    <button type="submit">Load Graph</button>
+</form>

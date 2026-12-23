@@ -1,0 +1,39 @@
+button, input, select {
+    padding: 10px 12px;
+    border-radius: 6px;
+    border: 1px solid var(--border);
+    color: var(--text);
+    max-width: 100%;
+}
+
+input, select {
+    background-color: var(--input);
+}
+
+button {
+    background-color: var(--primary);
+}
+
+.workspace-tab button {
+    background-color: var(--panel);
+}
+
+.workspace-tab button[aria-current="true"] {
+    background-color: var(--primary);
+}
+
+button:hover, .workspace-tab button:hover {
+    background-color: #1d4ed8;
+}
+
+label, .workspace-tabs p {
+    color: var(--secondary);
+}
+
+.success {
+    color: #4ade80;
+}
+
+.error {
+    color: #f87171;
+}

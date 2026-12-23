@@ -34,6 +34,7 @@ def home(request):
     if request.method=="POST":
         source_id=request.POST.get("source_id")
         visualizer_id=request.POST.get("visualizer_id")
+        file=request.FILES.get("file")
 
         try:
             source=plugin_manager.get_data_source(source_id)
@@ -41,10 +42,37 @@ def home(request):
         except KeyError:
             context["error"]="Selected plugin does not exist"
         else:
-            
-            service=GraphService(source,visualizer)
-            workspace=workspace_manager.create_workspace(source.name,service)
-            context["graph_html"]=workspace.load({})
+            service = GraphService(source, visualizer)
+
+            params = {}
+
+            if file is not None:
+                params["file"] = file
+
+            previous_workspace = workspace_manager.get_active_workspace()
+
+            workspace = workspace_manager.create_workspace(
+                source.name,
+                service
+            )
+
+            try:
+                workspace.load(params)
+
+            except ValueError as error:
+                workspace_manager.remove_workspace(workspace.id)
+
+                if previous_workspace is not None:
+                    workspace_manager.set_active_workspace(
+                        previous_workspace.id
+                    )
+
+                messages.error(request, str(error))
+
+            else:
+                messages.success(request, "Graph successfully loaded")
+
+            return redirect("explorer:home")
         
     active_workspace=workspace_manager.get_active_workspace()
 

@@ -1,0 +1,25 @@
+{
+    "@id": "faculty1",
+    "name": "FTN",
+    "city": "Novi Sad",
+    "students": [
+        {
+            "@id": "student1",
+            "name": "Ana",
+            "age": 20,
+            "average": 9.5
+        },
+        {
+            "@id": "student2",
+            "name": "Marko",
+            "age": 23,
+            "average": 8.7
+        },
+        {
+            "@id": "student3",
+            "name": "Petar",
+            "age": 25,
+            "average": 9.2
+        }
+    ]
+}
