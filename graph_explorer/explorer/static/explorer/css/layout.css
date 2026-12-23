@@ -1,0 +1,42 @@
+body {
+    max-width: 1400px;
+    margin: auto;
+    padding: 24px;
+}
+
+header {
+    border-bottom: 1px solid var(--border);
+}
+
+.workspace-tabs, .workspace-tab, .plugin-form, .graph-controls form {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.workspace-tabs {
+    margin: 16px 0;
+}
+
+.plugin-form, .graph-controls, main {
+    background-color: var(--panel);
+    padding: 20px;
+    margin-bottom: 16px;
+    border-radius: 8px;
+}
+
+.graph-controls form {
+    margin-bottom: 12px;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 12px;
+    }
+
+    .plugin-form, .graph-controls form {
+        flex-direction: column;
+        align-items: stretch;
+    }
+}

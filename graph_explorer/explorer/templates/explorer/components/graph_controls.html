@@ -1,0 +1,29 @@
+<section class="graph-controls" aria-label="Graph controls">
+    <form method="post" action="{% url 'explorer:search_graph' active_workspace.id %}">
+        {% csrf_token %}
+        <label for="query">Search</label>
+        <input type="search" id="query" name="query" placeholder="Search nodes" required>
+        <button type="submit">Search</button>
+    </form>
+
+    <form method="post" action="{% url 'explorer:filter_graph' active_workspace.id %}">
+        {% csrf_token %}
+        <label for="expression">Filter</label>
+        <input type="text" id="expression" name="expression" placeholder="age >= 22" required>
+        <button type="submit">Filter</button>
+    </form>
+
+    <form method="post" action="{% url 'explorer:reset_graph' active_workspace.id %}">
+        {% csrf_token %}
+        <button type="submit">Reset Graph</button>
+    </form>
+
+    <h2>Active operations</h2>
+    <ol>
+        {% for operation, value in active_workspace.operations %}
+            <li>{{ operation }}: {{ value }}</li>
+        {% empty %}
+            <li>No active operations</li>
+        {% endfor %}
+    </ol>
+</section>

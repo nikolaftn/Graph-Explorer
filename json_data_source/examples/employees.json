@@ -1,0 +1,2039 @@
+{
+    "@id": "1",
+    "name": "Employee 1",
+    "level": 0,
+    "age": 21,
+    "salary": 1010,
+    "team": [
+        {
+            "@id": "2",
+            "name": "Employee 2",
+            "level": 1,
+            "age": 22,
+            "salary": 1020,
+            "team": [
+                {
+                    "@id": "4",
+                    "name": "Employee 4",
+                    "level": 2,
+                    "age": 24,
+                    "salary": 1040,
+                    "team": [
+                        {
+                            "@id": "8",
+                            "name": "Employee 8",
+                            "level": 3,
+                            "age": 28,
+                            "salary": 1080,
+                            "team": [
+                                {
+                                    "@id": "16",
+                                    "name": "Employee 16",
+                                    "level": 4,
+                                    "age": 36,
+                                    "salary": 1160,
+                                    "team": [
+                                        {
+                                            "@id": "32",
+                                            "name": "Employee 32",
+                                            "level": 5,
+                                            "age": 52,
+                                            "salary": 1320,
+                                            "team": [
+                                                {
+                                                    "@id": "64",
+                                                    "name": "Employee 64",
+                                                    "level": 6,
+                                                    "age": 44,
+                                                    "salary": 1640,
+                                                    "team": [
+                                                        {
+                                                            "@id": "128",
+                                                            "name": "Employee 128",
+                                                            "level": 7,
+                                                            "age": 28,
+                                                            "salary": 2280
+                                                        },
+                                                        {
+                                                            "@id": "129",
+                                                            "name": "Employee 129",
+                                                            "level": 7,
+                                                            "age": 29,
+                                                            "salary": 2290
+                                                        }
+                                                    ]
+                                                },
+                                                {
+                                                    "@id": "65",
+                                                    "name": "Employee 65",
+                                                    "level": 6,
+                                                    "age": 45,
+                                                    "salary": 1650,
+                                                    "team": [
+                                                        {
+                                                            "@id": "130",
+                                                            "name": "Employee 130",
+                                                            "level": 7,
+                                                            "age": 30,
+                                                            "salary": 2300
+                                                        },
+                                                        {
+                                                            "@id": "131",
+                                                            "name": "Employee 131",
+                                                            "level": 7,
+                                                            "age": 31,
+                                                            "salary": 2310
+                                                        }
+                                                    ]
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "@id": "33",
+                                            "name": "Employee 33",
+                                            "level": 5,
+                                            "age": 53,
+                                            "salary": 1330,
+                                            "team": [
+                                                {
+                                                    "@id": "66",
+                                                    "name": "Employee 66",
+                                                    "level": 6,
+                                                    "age": 46,
+                                                    "salary": 1660,
+                                                    "team": [
+                                                        {
+                                                            "@id": "132",
+                                                            "name": "Employee 132",
+                                                            "level": 7,
+                                                            "age": 32,
+                                                            "salary": 2320
+                                                        },
+                                                        {
+                                                            "@id": "133",
+                                                            "name": "Employee 133",
+                                                            "level": 7,
+                                                            "age": 33,
+                                                            "salary": 2330
+                                                        }
+                                                    ]
+                                                },
+                                                {
+                                                    "@id": "67",
+                                                    "name": "Employee 67",
+                                                    "level": 6,
+                                                    "age": 47,
+                                                    "salary": 1670,
+                                                    "team": [
+                                                        {
+                                                            "@id": "134",
+                                                            "name": "Employee 134",
+                                                            "level": 7,
+                                                            "age": 34,
+                                                            "salary": 2340
+                                                        },
+                                                        {
+                                                            "@id": "135",
+                                                            "name": "Employee 135",
+                                                            "level": 7,
+                                                            "age": 35,
+                                                            "salary": 2350
+                                                        }
+                                                    ]
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "@id": "17",
+                                    "name": "Employee 17",
+                                    "level": 4,
+                                    "age": 37,
+                                    "salary": 1170,
+                                    "team": [
+                                        {
+                                            "@id": "34",
+                                            "name": "Employee 34",
+                                            "level": 5,
+                                            "age": 54,
+                                            "salary": 1340,
+                                            "team": [
+                                                {
+                                                    "@id": "68",
+                                                    "name": "Employee 68",
+                                                    "level": 6,
+                                                    "age": 48,
+                                                    "salary": 1680,
+                                                    "team": [
+                                                        {
+                                                            "@id": "136",
+                                                            "name": "Employee 136",
+                                                            "level": 7,
+                                                            "age": 36,
+                                                            "salary": 2360
+                                                        },
+                                                        {
+                                                            "@id": "137",
+                                                            "name": "Employee 137",
+                                                            "level": 7,
+                                                            "age": 37,
+                                                            "salary": 2370
+                                                        }
+                                                    ]
+                                                },
+                                                {
+                                                    "@id": "69",
+                                                    "name": "Employee 69",
+                                                    "level": 6,
+                                                    "age": 49,
+                                                    "salary": 1690,
+                                                    "team": [
+                                                        {
+                                                            "@id": "138",
+                                                            "name": "Employee 138",
+                                                            "level": 7,
+                                                            "age": 38,
+                                                            "salary": 2380
+                                                        },
+                                                        {
+                                                            "@id": "139",
+                                                            "name": "Employee 139",
+                                                            "level": 7,
+                                                            "age": 39,
+                                                            "salary": 2390
+                                                        }
+                                                    ]
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "@id": "35",
+                                            "name": "Employee 35",
+                                            "level": 5,
+                                            "age": 55,
+                                            "salary": 1350,
+                                            "team": [
+                                                {
+                                                    "@id": "70",
+                                                    "name": "Employee 70",
+                                                    "level": 6,
+                                                    "age": 50,
+                                                    "salary": 1700,
+                                                    "team": [
+                                                        {
+                                                            "@id": "140",
+                                                            "name": "Employee 140",
+                                                            "level": 7,
+                                                            "age": 40,
+                                                            "salary": 2400
+                                                        },
+                                                        {
+                                                            "@id": "141",
+                                                            "name": "Employee 141",
+                                                            "level": 7,
+                                                            "age": 41,
+                                                            "salary": 2410
+                                                        }
+                                                    ]
+                                                },
+                                                {
+                                                    "@id": "71",
+                                                    "name": "Employee 71",
+                                                    "level": 6,
+                                                    "age": 51,
+                                                    "salary": 1710,
+                                                    "team": [
+                                                        {
+                                                            "@id": "142",
+                                                            "name": "Employee 142",
+                                                            "level": 7,
+                                                            "age": 42,
+                                                            "salary": 2420
+                                                        },
+                                                        {
+                                                            "@id": "143",
+                                                            "name": "Employee 143",
+                                                            "level": 7,
+                                                            "age": 43,
+                                                            "salary": 2430
+                                                        }
+                                                    ]
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "@id": "9",
+                            "name": "Employee 9",
+                            "level": 3,
+                            "age": 29,
+                            "salary": 1090,
+                            "team": [
+                                {
+                                    "@id": "18",
+                                    "name": "Employee 18",
+                                    "level": 4,
+                                    "age": 38,
+                                    "salary": 1180,
+                                    "team": [
+                                        {
+                                            "@id": "36",
+                                            "name": "Employee 36",
+                                            "level": 5,
+                                            "age": 56,
+                                            "salary": 1360,
+                                            "team": [
+                                                {
+                                                    "@id": "72",
+                                                    "name": "Employee 72",
+                                                    "level": 6,
+                                                    "age": 52,
+                                                    "salary": 1720,
+                                                    "team": [
+                                                        {
+                                                            "@id": "144",
+                                                            "name": "Employee 144",
+                                                            "level": 7,
+                                                            "age": 44,
+                                                            "salary": 2440
+                                                        },
+                                                        {
+                                                            "@id": "145",
+                                                            "name": "Employee 145",
+                                                            "level": 7,
+                                                            "age": 45,
+                                                            "salary": 2450
+                                                        }
+                                                    ]
+                                                },
+                                                {
+                                                    "@id": "73",
+                                                    "name": "Employee 73",
+                                                    "level": 6,
+                                                    "age": 53,
+                                                    "salary": 1730,
+                                                    "team": [
+                                                        {
+                                                            "@id": "146",
+                                                            "name": "Employee 146",
+                                                            "level": 7,
+                                                            "age": 46,
+                                                            "salary": 2460
+                                                        },
+                                                        {
+                                                            "@id": "147",
+                                                            "name": "Employee 147",
+                                                            "level": 7,
+                                                            "age": 47,
+                                                            "salary": 2470
+                                                        }
+                                                    ]
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "@id": "37",
+                                            "name": "Employee 37",
+                                            "level": 5,
+                                            "age": 57,
+                                            "salary": 1370,
+                                            "team": [
+                                                {
+                                                    "@id": "74",
+                                                    "name": "Employee 74",
+                                                    "level": 6,
+                                                    "age": 54,
+                                                    "salary": 1740,
+                                                    "team": [
+                                                        {
+                                                            "@id": "148",
+                                                            "name": "Employee 148",
+                                                            "level": 7,
+                                                            "age": 48,
+                                                            "salary": 2480
+                                                        },
+                                                        {
+                                                            "@id": "149",
+                                                            "name": "Employee 149",
+                                                            "level": 7,
+                                                            "age": 49,
+                                                            "salary": 2490
+                                                        }
+                                                    ]
+                                                },
+                                                {
+                                                    "@id": "75",
+                                                    "name": "Employee 75",
+                                                    "level": 6,
+                                                    "age": 55,
+                                                    "salary": 1750,
+                                                    "team": [
+                                                        {
+                                                            "@id": "150",
+                                                            "name": "Employee 150",
+                                                            "level": 7,
+                                                            "age": 50,
+                                                            "salary": 2500
+                                                        },
+                                                        {
+                                                            "@id": "151",
+                                                            "name": "Employee 151",
+                                                            "level": 7,
+                                                            "age": 51,
+                                                            "salary": 2510
+                                                        }
+                                                    ]
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "@id": "19",
+                                    "name": "Employee 19",
+                                    "level": 4,
+                                    "age": 39,
+                                    "salary": 1190,
+                                    "team": [
+                                        {
+                                            "@id": "38",
+                                            "name": "Employee 38",
+                                            "level": 5,
+                                            "age": 58,
+                                            "salary": 1380,
+                                            "team": [
+                                                {
+                                                    "@id": "76",
+                                                    "name": "Employee 76",
+                                                    "level": 6,
+                                                    "age": 56,
+                                                    "salary": 1760,
+                                                    "team": [
+                                                        {
+                                                            "@id": "152",
+                                                            "name": "Employee 152",
+                                                            "level": 7,
+                                                            "age": 52,
+                                                            "salary": 2520
+                                                        },
+                                                        {
+                                                            "@id": "153",
+                                                            "name": "Employee 153",
+                                                            "level": 7,
+                                                            "age": 53,
+                                                            "salary": 2530
+                                                        }
+                                                    ]
+                                                },
+                                                {
+                                                    "@id": "77",
+                                                    "name": "Employee 77",
+                                                    "level": 6,
+                                                    "age": 57,
+                                                    "salary": 1770,
+                                                    "team": [
+                                                        {
+                                                            "@id": "154",
+                                                            "name": "Employee 154",
+                                                            "level": 7,
+                                                            "age": 54,
+                                                            "salary": 2540
+                                                        },
+                                                        {
+                                                            "@id": "155",
+                                                            "name": "Employee 155",
+                                                            "level": 7,
+                                                            "age": 55,
+                                                            "salary": 2550
+                                                        }
+                                                    ]
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "@id": "39",
+                                            "name": "Employee 39",
+                                            "level": 5,
+                                            "age": 59,
+                                            "salary": 1390,
+                                            "team": [
+                                                {
+                                                    "@id": "78",
+                                                    "name": "Employee 78",
+                                                    "level": 6,
+                                                    "age": 58,
+                                                    "salary": 1780,
+                                                    "team": [
+                                                        {
+                                                            "@id": "156",
+                                                            "name": "Employee 156",
+                                                            "level": 7,
+                                                            "age": 56,
+                                                            "salary": 2560
+                                                        },
+                                                        {
+                                                            "@id": "157",
+                                                            "name": "Employee 157",
+                                                            "level": 7,
+                                                            "age": 57,
+                                                            "salary": 2570
+                                                        }
+                                                    ]
+                                                },
+                                                {
+                                                    "@id": "79",
+                                                    "name": "Employee 79",
+                                                    "level": 6,
+                                                    "age": 59,
+                                                    "salary": 1790,
+                                                    "team": [
+                                                        {
+                                                            "@id": "158",
+                                                            "name": "Employee 158",
+                                                            "level": 7,
+                                                            "age": 58,
+                                                            "salary": 2580
+                                                        },
+                                                        {
+                                                            "@id": "159",
+                                                            "name": "Employee 159",
+                                                            "level": 7,
+                                                            "age": 59,
+                                                            "salary": 2590
+                                                        }
+                                                    ]
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "@id": "5",
+                    "name": "Employee 5",
+                    "level": 2,
+                    "age": 25,
+                    "salary": 1050,
+                    "team": [
+                        {
+                            "@id": "10",
+                            "name": "Employee 10",
+                            "level": 3,
+                            "age": 30,
+                            "salary": 1100,
+                            "team": [
+                                {
+                                    "@id": "20",
+                                    "name": "Employee 20",
+                                    "level": 4,
+                                    "age": 40,
+                                    "salary": 1200,
+                                    "team": [
+                                        {
+                                            "@id": "40",
+                                            "name": "Employee 40",
+                                            "level": 5,
+                                            "age": 20,
+                                            "salary": 1400,
+                                            "team": [
+                                                {
+                                                    "@id": "80",
+                                                    "name": "Employee 80",
+                                                    "level": 6,
+                                                    "age": 20,
+                                                    "salary": 1800,
+                                                    "team": [
+                                                        {
+                                                            "@id": "160",
+                                                            "name": "Employee 160",
+                                                            "level": 7,
+                                                            "age": 20,
+                                                            "salary": 2600
+                                                        },
+                                                        {
+                                                            "@id": "161",
+                                                            "name": "Employee 161",
+                                                            "level": 7,
+                                                            "age": 21,
+                                                            "salary": 2610
+                                                        }
+                                                    ]
+                                                },
+                                                {
+                                                    "@id": "81",
+                                                    "name": "Employee 81",
+                                                    "level": 6,
+                                                    "age": 21,
+                                                    "salary": 1810,
+                                                    "team": [
+                                                        {
+                                                            "@id": "162",
+                                                            "name": "Employee 162",
+                                                            "level": 7,
+                                                            "age": 22,
+                                                            "salary": 2620
+                                                        },
+                                                        {
+                                                            "@id": "163",
+                                                            "name": "Employee 163",
+                                                            "level": 7,
+                                                            "age": 23,
+                                                            "salary": 2630
+                                                        }
+                                                    ]
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "@id": "41",
+                                            "name": "Employee 41",
+                                            "level": 5,
+                                            "age": 21,
+                                            "salary": 1410,
+                                            "team": [
+                                                {
+                                                    "@id": "82",
+                                                    "name": "Employee 82",
+                                                    "level": 6,
+                                                    "age": 22,
+                                                    "salary": 1820,
+                                                    "team": [
+                                                        {
+                                                            "@id": "164",
+                                                            "name": "Employee 164",
+                                                            "level": 7,
+                                                            "age": 24,
+                                                            "salary": 2640
+                                                        },
+                                                        {
+                                                            "@id": "165",
+                                                            "name": "Employee 165",
+                                                            "level": 7,
+                                                            "age": 25,
+                                                            "salary": 2650
+                                                        }
+                                                    ]
+                                                },
+                                                {
+                                                    "@id": "83",
+                                                    "name": "Employee 83",
+                                                    "level": 6,
+                                                    "age": 23,
+                                                    "salary": 1830,
+                                                    "team": [
+                                                        {
+                                                            "@id": "166",
+                                                            "name": "Employee 166",
+                                                            "level": 7,
+                                                            "age": 26,
+                                                            "salary": 2660
+                                                        },
+                                                        {
+                                                            "@id": "167",
+                                                            "name": "Employee 167",
+                                                            "level": 7,
+                                                            "age": 27,
+                                                            "salary": 2670
+                                                        }
+                                                    ]
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "@id": "21",
+                                    "name": "Employee 21",
+                                    "level": 4,
+                                    "age": 41,
+                                    "salary": 1210,
+                                    "team": [
+                                        {
+                                            "@id": "42",
+                                            "name": "Employee 42",
+                                            "level": 5,
+                                            "age": 22,
+                                            "salary": 1420,
+                                            "team": [
+                                                {
+                                                    "@id": "84",
+                                                    "name": "Employee 84",
+                                                    "level": 6,
+                                                    "age": 24,
+                                                    "salary": 1840,
+                                                    "team": [
+                                                        {
+                                                            "@id": "168",
+                                                            "name": "Employee 168",
+                                                            "level": 7,
+                                                            "age": 28,
+                                                            "salary": 2680
+                                                        },
+                                                        {
+                                                            "@id": "169",
+                                                            "name": "Employee 169",
+                                                            "level": 7,
+                                                            "age": 29,
+                                                            "salary": 2690
+                                                        }
+                                                    ]
+                                                },
+                                                {
+                                                    "@id": "85",
+                                                    "name": "Employee 85",
+                                                    "level": 6,
+                                                    "age": 25,
+                                                    "salary": 1850,
+                                                    "team": [
+                                                        {
+                                                            "@id": "170",
+                                                            "name": "Employee 170",
+                                                            "level": 7,
+                                                            "age": 30,
+                                                            "salary": 2700
+                                                        },
+                                                        {
+                                                            "@id": "171",
+                                                            "name": "Employee 171",
+                                                            "level": 7,
+                                                            "age": 31,
+                                                            "salary": 2710
+                                                        }
+                                                    ]
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "@id": "43",
+                                            "name": "Employee 43",
+                                            "level": 5,
+                                            "age": 23,
+                                            "salary": 1430,
+                                            "team": [
+                                                {
+                                                    "@id": "86",
+                                                    "name": "Employee 86",
+                                                    "level": 6,
+                                                    "age": 26,
+                                                    "salary": 1860,
+                                                    "team": [
+                                                        {
+                                                            "@id": "172",
+                                                            "name": "Employee 172",
+                                                            "level": 7,
+                                                            "age": 32,
+                                                            "salary": 2720
+                                                        },
+                                                        {
+                                                            "@id": "173",
+                                                            "name": "Employee 173",
+                                                            "level": 7,
+                                                            "age": 33,
+                                                            "salary": 2730
+                                                        }
+                                                    ]
+                                                },
+                                                {
+                                                    "@id": "87",
+                                                    "name": "Employee 87",
+                                                    "level": 6,
+                                                    "age": 27,
+                                                    "salary": 1870,
+                                                    "team": [
+                                                        {
+                                                            "@id": "174",
+                                                            "name": "Employee 174",
+                                                            "level": 7,
+                                                            "age": 34,
+                                                            "salary": 2740
+                                                        },
+                                                        {
+                                                            "@id": "175",
+                                                            "name": "Employee 175",
+                                                            "level": 7,
+                                                            "age": 35,
+                                                            "salary": 2750
+                                                        }
+                                                    ]
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "@id": "11",
+                            "name": "Employee 11",
+                            "level": 3,
+                            "age": 31,
+                            "salary": 1110,
+                            "team": [
+                                {
+                                    "@id": "22",
+                                    "name": "Employee 22",
+                                    "level": 4,
+                                    "age": 42,
+                                    "salary": 1220,
+                                    "team": [
+                                        {
+                                            "@id": "44",
+                                            "name": "Employee 44",
+                                            "level": 5,
+                                            "age": 24,
+                                            "salary": 1440,
+                                            "team": [
+                                                {
+                                                    "@id": "88",
+                                                    "name": "Employee 88",
+                                                    "level": 6,
+                                                    "age": 28,
+                                                    "salary": 1880,
+                                                    "team": [
+                                                        {
+                                                            "@id": "176",
+                                                            "name": "Employee 176",
+                                                            "level": 7,
+                                                            "age": 36,
+                                                            "salary": 2760
+                                                        },
+                                                        {
+                                                            "@id": "177",
+                                                            "name": "Employee 177",
+                                                            "level": 7,
+                                                            "age": 37,
+                                                            "salary": 2770
+                                                        }
+                                                    ]
+                                                },
+                                                {
+                                                    "@id": "89",
+                                                    "name": "Employee 89",
+                                                    "level": 6,
+                                                    "age": 29,
+                                                    "salary": 1890,
+                                                    "team": [
+                                                        {
+                                                            "@id": "178",
+                                                            "name": "Employee 178",
+                                                            "level": 7,
+                                                            "age": 38,
+                                                            "salary": 2780
+                                                        },
+                                                        {
+                                                            "@id": "179",
+                                                            "name": "Employee 179",
+                                                            "level": 7,
+                                                            "age": 39,
+                                                            "salary": 2790
+                                                        }
+                                                    ]
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "@id": "45",
+                                            "name": "Employee 45",
+                                            "level": 5,
+                                            "age": 25,
+                                            "salary": 1450,
+                                            "team": [
+                                                {
+                                                    "@id": "90",
+                                                    "name": "Employee 90",
+                                                    "level": 6,
+                                                    "age": 30,
+                                                    "salary": 1900,
+                                                    "team": [
+                                                        {
+                                                            "@id": "180",
+                                                            "name": "Employee 180",
+                                                            "level": 7,
+                                                            "age": 40,
+                                                            "salary": 2800
+                                                        },
+                                                        {
+                                                            "@id": "181",
+                                                            "name": "Employee 181",
+                                                            "level": 7,
+                                                            "age": 41,
+                                                            "salary": 2810
+                                                        }
+                                                    ]
+                                                },
+                                                {
+                                                    "@id": "91",
+                                                    "name": "Employee 91",
+                                                    "level": 6,
+                                                    "age": 31,
+                                                    "salary": 1910,
+                                                    "team": [
+                                                        {
+                                                            "@id": "182",
+                                                            "name": "Employee 182",
+                                                            "level": 7,
+                                                            "age": 42,
+                                                            "salary": 2820
+                                                        },
+                                                        {
+                                                            "@id": "183",
+                                                            "name": "Employee 183",
+                                                            "level": 7,
+                                                            "age": 43,
+                                                            "salary": 2830
+                                                        }
+                                                    ]
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "@id": "23",
+                                    "name": "Employee 23",
+                                    "level": 4,
+                                    "age": 43,
+                                    "salary": 1230,
+                                    "team": [
+                                        {
+                                            "@id": "46",
+                                            "name": "Employee 46",
+                                            "level": 5,
+                                            "age": 26,
+                                            "salary": 1460,
+                                            "team": [
+                                                {
+                                                    "@id": "92",
+                                                    "name": "Employee 92",
+                                                    "level": 6,
+                                                    "age": 32,
+                                                    "salary": 1920,
+                                                    "team": [
+                                                        {
+                                                            "@id": "184",
+                                                            "name": "Employee 184",
+                                                            "level": 7,
+                                                            "age": 44,
+                                                            "salary": 2840
+                                                        },
+                                                        {
+                                                            "@id": "185",
+                                                            "name": "Employee 185",
+                                                            "level": 7,
+                                                            "age": 45,
+                                                            "salary": 2850
+                                                        }
+                                                    ]
+                                                },
+                                                {
+                                                    "@id": "93",
+                                                    "name": "Employee 93",
+                                                    "level": 6,
+                                                    "age": 33,
+                                                    "salary": 1930,
+                                                    "team": [
+                                                        {
+                                                            "@id": "186",
+                                                            "name": "Employee 186",
+                                                            "level": 7,
+                                                            "age": 46,
+                                                            "salary": 2860
+                                                        },
+                                                        {
+                                                            "@id": "187",
+                                                            "name": "Employee 187",
+                                                            "level": 7,
+                                                            "age": 47,
+                                                            "salary": 2870
+                                                        }
+                                                    ]
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "@id": "47",
+                                            "name": "Employee 47",
+                                            "level": 5,
+                                            "age": 27,
+                                            "salary": 1470,
+                                            "team": [
+                                                {
+                                                    "@id": "94",
+                                                    "name": "Employee 94",
+                                                    "level": 6,
+                                                    "age": 34,
+                                                    "salary": 1940,
+                                                    "team": [
+                                                        {
+                                                            "@id": "188",
+                                                            "name": "Employee 188",
+                                                            "level": 7,
+                                                            "age": 48,
+                                                            "salary": 2880
+                                                        },
+                                                        {
+                                                            "@id": "189",
+                                                            "name": "Employee 189",
+                                                            "level": 7,
+                                                            "age": 49,
+                                                            "salary": 2890
+                                                        }
+                                                    ]
+                                                },
+                                                {
+                                                    "@id": "95",
+                                                    "name": "Employee 95",
+                                                    "level": 6,
+                                                    "age": 35,
+                                                    "salary": 1950,
+                                                    "team": [
+                                                        {
+                                                            "@id": "190",
+                                                            "name": "Employee 190",
+                                                            "level": 7,
+                                                            "age": 50,
+                                                            "salary": 2900
+                                                        },
+                                                        {
+                                                            "@id": "191",
+                                                            "name": "Employee 191",
+                                                            "level": 7,
+                                                            "age": 51,
+                                                            "salary": 2910
+                                                        }
+                                                    ]
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "@id": "3",
+            "name": "Employee 3",
+            "level": 1,
+            "age": 23,
+            "salary": 1030,
+            "team": [
+                {
+                    "@id": "6",
+                    "name": "Employee 6",
+                    "level": 2,
+                    "age": 26,
+                    "salary": 1060,
+                    "team": [
+                        {
+                            "@id": "12",
+                            "name": "Employee 12",
+                            "level": 3,
+                            "age": 32,
+                            "salary": 1120,
+                            "team": [
+                                {
+                                    "@id": "24",
+                                    "name": "Employee 24",
+                                    "level": 4,
+                                    "age": 44,
+                                    "salary": 1240,
+                                    "team": [
+                                        {
+                                            "@id": "48",
+                                            "name": "Employee 48",
+                                            "level": 5,
+                                            "age": 28,
+                                            "salary": 1480,
+                                            "team": [
+                                                {
+                                                    "@id": "96",
+                                                    "name": "Employee 96",
+                                                    "level": 6,
+                                                    "age": 36,
+                                                    "salary": 1960,
+                                                    "team": [
+                                                        {
+                                                            "@id": "192",
+                                                            "name": "Employee 192",
+                                                            "level": 7,
+                                                            "age": 52,
+                                                            "salary": 2920
+                                                        },
+                                                        {
+                                                            "@id": "193",
+                                                            "name": "Employee 193",
+                                                            "level": 7,
+                                                            "age": 53,
+                                                            "salary": 2930
+                                                        }
+                                                    ]
+                                                },
+                                                {
+                                                    "@id": "97",
+                                                    "name": "Employee 97",
+                                                    "level": 6,
+                                                    "age": 37,
+                                                    "salary": 1970,
+                                                    "team": [
+                                                        {
+                                                            "@id": "194",
+                                                            "name": "Employee 194",
+                                                            "level": 7,
+                                                            "age": 54,
+                                                            "salary": 2940
+                                                        },
+                                                        {
+                                                            "@id": "195",
+                                                            "name": "Employee 195",
+                                                            "level": 7,
+                                                            "age": 55,
+                                                            "salary": 2950
+                                                        }
+                                                    ]
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "@id": "49",
+                                            "name": "Employee 49",
+                                            "level": 5,
+                                            "age": 29,
+                                            "salary": 1490,
+                                            "team": [
+                                                {
+                                                    "@id": "98",
+                                                    "name": "Employee 98",
+                                                    "level": 6,
+                                                    "age": 38,
+                                                    "salary": 1980,
+                                                    "team": [
+                                                        {
+                                                            "@id": "196",
+                                                            "name": "Employee 196",
+                                                            "level": 7,
+                                                            "age": 56,
+                                                            "salary": 2960
+                                                        },
+                                                        {
+                                                            "@id": "197",
+                                                            "name": "Employee 197",
+                                                            "level": 7,
+                                                            "age": 57,
+                                                            "salary": 2970
+                                                        }
+                                                    ]
+                                                },
+                                                {
+                                                    "@id": "99",
+                                                    "name": "Employee 99",
+                                                    "level": 6,
+                                                    "age": 39,
+                                                    "salary": 1990,
+                                                    "team": [
+                                                        {
+                                                            "@id": "198",
+                                                            "name": "Employee 198",
+                                                            "level": 7,
+                                                            "age": 58,
+                                                            "salary": 2980
+                                                        },
+                                                        {
+                                                            "@id": "199",
+                                                            "name": "Employee 199",
+                                                            "level": 7,
+                                                            "age": 59,
+                                                            "salary": 2990
+                                                        }
+                                                    ]
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "@id": "25",
+                                    "name": "Employee 25",
+                                    "level": 4,
+                                    "age": 45,
+                                    "salary": 1250,
+                                    "team": [
+                                        {
+                                            "@id": "50",
+                                            "name": "Employee 50",
+                                            "level": 5,
+                                            "age": 30,
+                                            "salary": 1500,
+                                            "team": [
+                                                {
+                                                    "@id": "100",
+                                                    "name": "Employee 100",
+                                                    "level": 6,
+                                                    "age": 40,
+                                                    "salary": 2000,
+                                                    "team": [
+                                                        {
+                                                            "@id": "200",
+                                                            "name": "Employee 200",
+                                                            "level": 7,
+                                                            "age": 20,
+                                                            "salary": 3000
+                                                        },
+                                                        {
+                                                            "@id": "201",
+                                                            "name": "Employee 201",
+                                                            "level": 7,
+                                                            "age": 21,
+                                                            "salary": 3010
+                                                        }
+                                                    ]
+                                                },
+                                                {
+                                                    "@id": "101",
+                                                    "name": "Employee 101",
+                                                    "level": 6,
+                                                    "age": 41,
+                                                    "salary": 2010,
+                                                    "team": [
+                                                        {
+                                                            "@id": "202",
+                                                            "name": "Employee 202",
+                                                            "level": 7,
+                                                            "age": 22,
+                                                            "salary": 3020
+                                                        },
+                                                        {
+                                                            "@id": "203",
+                                                            "name": "Employee 203",
+                                                            "level": 7,
+                                                            "age": 23,
+                                                            "salary": 3030
+                                                        }
+                                                    ]
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "@id": "51",
+                                            "name": "Employee 51",
+                                            "level": 5,
+                                            "age": 31,
+                                            "salary": 1510,
+                                            "team": [
+                                                {
+                                                    "@id": "102",
+                                                    "name": "Employee 102",
+                                                    "level": 6,
+                                                    "age": 42,
+                                                    "salary": 2020,
+                                                    "team": [
+                                                        {
+                                                            "@id": "204",
+                                                            "name": "Employee 204",
+                                                            "level": 7,
+                                                            "age": 24,
+                                                            "salary": 3040
+                                                        },
+                                                        {
+                                                            "@id": "205",
+                                                            "name": "Employee 205",
+                                                            "level": 7,
+                                                            "age": 25,
+                                                            "salary": 3050
+                                                        }
+                                                    ]
+                                                },
+                                                {
+                                                    "@id": "103",
+                                                    "name": "Employee 103",
+                                                    "level": 6,
+                                                    "age": 43,
+                                                    "salary": 2030,
+                                                    "team": [
+                                                        {
+                                                            "@id": "206",
+                                                            "name": "Employee 206",
+                                                            "level": 7,
+                                                            "age": 26,
+                                                            "salary": 3060
+                                                        },
+                                                        {
+                                                            "@id": "207",
+                                                            "name": "Employee 207",
+                                                            "level": 7,
+                                                            "age": 27,
+                                                            "salary": 3070
+                                                        }
+                                                    ]
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "@id": "13",
+                            "name": "Employee 13",
+                            "level": 3,
+                            "age": 33,
+                            "salary": 1130,
+                            "team": [
+                                {
+                                    "@id": "26",
+                                    "name": "Employee 26",
+                                    "level": 4,
+                                    "age": 46,
+                                    "salary": 1260,
+                                    "team": [
+                                        {
+                                            "@id": "52",
+                                            "name": "Employee 52",
+                                            "level": 5,
+                                            "age": 32,
+                                            "salary": 1520,
+                                            "team": [
+                                                {
+                                                    "@id": "104",
+                                                    "name": "Employee 104",
+                                                    "level": 6,
+                                                    "age": 44,
+                                                    "salary": 2040,
+                                                    "team": [
+                                                        {
+                                                            "@id": "208",
+                                                            "name": "Employee 208",
+                                                            "level": 7,
+                                                            "age": 28,
+                                                            "salary": 3080
+                                                        },
+                                                        {
+                                                            "@id": "209",
+                                                            "name": "Employee 209",
+                                                            "level": 7,
+                                                            "age": 29,
+                                                            "salary": 3090
+                                                        }
+                                                    ]
+                                                },
+                                                {
+                                                    "@id": "105",
+                                                    "name": "Employee 105",
+                                                    "level": 6,
+                                                    "age": 45,
+                                                    "salary": 2050,
+                                                    "team": [
+                                                        {
+                                                            "@id": "210",
+                                                            "name": "Employee 210",
+                                                            "level": 7,
+                                                            "age": 30,
+                                                            "salary": 3100
+                                                        },
+                                                        {
+                                                            "@id": "211",
+                                                            "name": "Employee 211",
+                                                            "level": 7,
+                                                            "age": 31,
+                                                            "salary": 3110
+                                                        }
+                                                    ]
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "@id": "53",
+                                            "name": "Employee 53",
+                                            "level": 5,
+                                            "age": 33,
+                                            "salary": 1530,
+                                            "team": [
+                                                {
+                                                    "@id": "106",
+                                                    "name": "Employee 106",
+                                                    "level": 6,
+                                                    "age": 46,
+                                                    "salary": 2060,
+                                                    "team": [
+                                                        {
+                                                            "@id": "212",
+                                                            "name": "Employee 212",
+                                                            "level": 7,
+                                                            "age": 32,
+                                                            "salary": 3120
+                                                        },
+                                                        {
+                                                            "@id": "213",
+                                                            "name": "Employee 213",
+                                                            "level": 7,
+                                                            "age": 33,
+                                                            "salary": 3130
+                                                        }
+                                                    ]
+                                                },
+                                                {
+                                                    "@id": "107",
+                                                    "name": "Employee 107",
+                                                    "level": 6,
+                                                    "age": 47,
+                                                    "salary": 2070,
+                                                    "team": [
+                                                        {
+                                                            "@id": "214",
+                                                            "name": "Employee 214",
+                                                            "level": 7,
+                                                            "age": 34,
+                                                            "salary": 3140
+                                                        },
+                                                        {
+                                                            "@id": "215",
+                                                            "name": "Employee 215",
+                                                            "level": 7,
+                                                            "age": 35,
+                                                            "salary": 3150
+                                                        }
+                                                    ]
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "@id": "27",
+                                    "name": "Employee 27",
+                                    "level": 4,
+                                    "age": 47,
+                                    "salary": 1270,
+                                    "team": [
+                                        {
+                                            "@id": "54",
+                                            "name": "Employee 54",
+                                            "level": 5,
+                                            "age": 34,
+                                            "salary": 1540,
+                                            "team": [
+                                                {
+                                                    "@id": "108",
+                                                    "name": "Employee 108",
+                                                    "level": 6,
+                                                    "age": 48,
+                                                    "salary": 2080,
+                                                    "team": [
+                                                        {
+                                                            "@id": "216",
+                                                            "name": "Employee 216",
+                                                            "level": 7,
+                                                            "age": 36,
+                                                            "salary": 3160
+                                                        },
+                                                        {
+                                                            "@id": "217",
+                                                            "name": "Employee 217",
+                                                            "level": 7,
+                                                            "age": 37,
+                                                            "salary": 3170
+                                                        }
+                                                    ]
+                                                },
+                                                {
+                                                    "@id": "109",
+                                                    "name": "Employee 109",
+                                                    "level": 6,
+                                                    "age": 49,
+                                                    "salary": 2090,
+                                                    "team": [
+                                                        {
+                                                            "@id": "218",
+                                                            "name": "Employee 218",
+                                                            "level": 7,
+                                                            "age": 38,
+                                                            "salary": 3180
+                                                        },
+                                                        {
+                                                            "@id": "219",
+                                                            "name": "Employee 219",
+                                                            "level": 7,
+                                                            "age": 39,
+                                                            "salary": 3190
+                                                        }
+                                                    ]
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "@id": "55",
+                                            "name": "Employee 55",
+                                            "level": 5,
+                                            "age": 35,
+                                            "salary": 1550,
+                                            "team": [
+                                                {
+                                                    "@id": "110",
+                                                    "name": "Employee 110",
+                                                    "level": 6,
+                                                    "age": 50,
+                                                    "salary": 2100,
+                                                    "team": [
+                                                        {
+                                                            "@id": "220",
+                                                            "name": "Employee 220",
+                                                            "level": 7,
+                                                            "age": 40,
+                                                            "salary": 3200
+                                                        },
+                                                        {
+                                                            "@id": "221",
+                                                            "name": "Employee 221",
+                                                            "level": 7,
+                                                            "age": 41,
+                                                            "salary": 3210
+                                                        }
+                                                    ]
+                                                },
+                                                {
+                                                    "@id": "111",
+                                                    "name": "Employee 111",
+                                                    "level": 6,
+                                                    "age": 51,
+                                                    "salary": 2110,
+                                                    "team": [
+                                                        {
+                                                            "@id": "222",
+                                                            "name": "Employee 222",
+                                                            "level": 7,
+                                                            "age": 42,
+                                                            "salary": 3220
+                                                        },
+                                                        {
+                                                            "@id": "223",
+                                                            "name": "Employee 223",
+                                                            "level": 7,
+                                                            "age": 43,
+                                                            "salary": 3230
+                                                        }
+                                                    ]
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "@id": "7",
+                    "name": "Employee 7",
+                    "level": 2,
+                    "age": 27,
+                    "salary": 1070,
+                    "team": [
+                        {
+                            "@id": "14",
+                            "name": "Employee 14",
+                            "level": 3,
+                            "age": 34,
+                            "salary": 1140,
+                            "team": [
+                                {
+                                    "@id": "28",
+                                    "name": "Employee 28",
+                                    "level": 4,
+                                    "age": 48,
+                                    "salary": 1280,
+                                    "team": [
+                                        {
+                                            "@id": "56",
+                                            "name": "Employee 56",
+                                            "level": 5,
+                                            "age": 36,
+                                            "salary": 1560,
+                                            "team": [
+                                                {
+                                                    "@id": "112",
+                                                    "name": "Employee 112",
+                                                    "level": 6,
+                                                    "age": 52,
+                                                    "salary": 2120,
+                                                    "team": [
+                                                        {
+                                                            "@id": "224",
+                                                            "name": "Employee 224",
+                                                            "level": 7,
+                                                            "age": 44,
+                                                            "salary": 3240
+                                                        },
+                                                        {
+                                                            "@id": "225",
+                                                            "name": "Employee 225",
+                                                            "level": 7,
+                                                            "age": 45,
+                                                            "salary": 3250
+                                                        }
+                                                    ]
+                                                },
+                                                {
+                                                    "@id": "113",
+                                                    "name": "Employee 113",
+                                                    "level": 6,
+                                                    "age": 53,
+                                                    "salary": 2130,
+                                                    "team": [
+                                                        {
+                                                            "@id": "226",
+                                                            "name": "Employee 226",
+                                                            "level": 7,
+                                                            "age": 46,
+                                                            "salary": 3260
+                                                        },
+                                                        {
+                                                            "@id": "227",
+                                                            "name": "Employee 227",
+                                                            "level": 7,
+                                                            "age": 47,
+                                                            "salary": 3270
+                                                        }
+                                                    ]
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "@id": "57",
+                                            "name": "Employee 57",
+                                            "level": 5,
+                                            "age": 37,
+                                            "salary": 1570,
+                                            "team": [
+                                                {
+                                                    "@id": "114",
+                                                    "name": "Employee 114",
+                                                    "level": 6,
+                                                    "age": 54,
+                                                    "salary": 2140,
+                                                    "team": [
+                                                        {
+                                                            "@id": "228",
+                                                            "name": "Employee 228",
+                                                            "level": 7,
+                                                            "age": 48,
+                                                            "salary": 3280
+                                                        },
+                                                        {
+                                                            "@id": "229",
+                                                            "name": "Employee 229",
+                                                            "level": 7,
+                                                            "age": 49,
+                                                            "salary": 3290
+                                                        }
+                                                    ]
+                                                },
+                                                {
+                                                    "@id": "115",
+                                                    "name": "Employee 115",
+                                                    "level": 6,
+                                                    "age": 55,
+                                                    "salary": 2150,
+                                                    "team": [
+                                                        {
+                                                            "@id": "230",
+                                                            "name": "Employee 230",
+                                                            "level": 7,
+                                                            "age": 50,
+                                                            "salary": 3300
+                                                        },
+                                                        {
+                                                            "@id": "231",
+                                                            "name": "Employee 231",
+                                                            "level": 7,
+                                                            "age": 51,
+                                                            "salary": 3310
+                                                        }
+                                                    ]
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "@id": "29",
+                                    "name": "Employee 29",
+                                    "level": 4,
+                                    "age": 49,
+                                    "salary": 1290,
+                                    "team": [
+                                        {
+                                            "@id": "58",
+                                            "name": "Employee 58",
+                                            "level": 5,
+                                            "age": 38,
+                                            "salary": 1580,
+                                            "team": [
+                                                {
+                                                    "@id": "116",
+                                                    "name": "Employee 116",
+                                                    "level": 6,
+                                                    "age": 56,
+                                                    "salary": 2160,
+                                                    "team": [
+                                                        {
+                                                            "@id": "232",
+                                                            "name": "Employee 232",
+                                                            "level": 7,
+                                                            "age": 52,
+                                                            "salary": 3320
+                                                        },
+                                                        {
+                                                            "@id": "233",
+                                                            "name": "Employee 233",
+                                                            "level": 7,
+                                                            "age": 53,
+                                                            "salary": 3330
+                                                        }
+                                                    ]
+                                                },
+                                                {
+                                                    "@id": "117",
+                                                    "name": "Employee 117",
+                                                    "level": 6,
+                                                    "age": 57,
+                                                    "salary": 2170,
+                                                    "team": [
+                                                        {
+                                                            "@id": "234",
+                                                            "name": "Employee 234",
+                                                            "level": 7,
+                                                            "age": 54,
+                                                            "salary": 3340
+                                                        },
+                                                        {
+                                                            "@id": "235",
+                                                            "name": "Employee 235",
+                                                            "level": 7,
+                                                            "age": 55,
+                                                            "salary": 3350
+                                                        }
+                                                    ]
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "@id": "59",
+                                            "name": "Employee 59",
+                                            "level": 5,
+                                            "age": 39,
+                                            "salary": 1590,
+                                            "team": [
+                                                {
+                                                    "@id": "118",
+                                                    "name": "Employee 118",
+                                                    "level": 6,
+                                                    "age": 58,
+                                                    "salary": 2180,
+                                                    "team": [
+                                                        {
+                                                            "@id": "236",
+                                                            "name": "Employee 236",
+                                                            "level": 7,
+                                                            "age": 56,
+                                                            "salary": 3360
+                                                        },
+                                                        {
+                                                            "@id": "237",
+                                                            "name": "Employee 237",
+                                                            "level": 7,
+                                                            "age": 57,
+                                                            "salary": 3370
+                                                        }
+                                                    ]
+                                                },
+                                                {
+                                                    "@id": "119",
+                                                    "name": "Employee 119",
+                                                    "level": 6,
+                                                    "age": 59,
+                                                    "salary": 2190,
+                                                    "team": [
+                                                        {
+                                                            "@id": "238",
+                                                            "name": "Employee 238",
+                                                            "level": 7,
+                                                            "age": 58,
+                                                            "salary": 3380
+                                                        },
+                                                        {
+                                                            "@id": "239",
+                                                            "name": "Employee 239",
+                                                            "level": 7,
+                                                            "age": 59,
+                                                            "salary": 3390
+                                                        }
+                                                    ]
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "@id": "15",
+                            "name": "Employee 15",
+                            "level": 3,
+                            "age": 35,
+                            "salary": 1150,
+                            "team": [
+                                {
+                                    "@id": "30",
+                                    "name": "Employee 30",
+                                    "level": 4,
+                                    "age": 50,
+                                    "salary": 1300,
+                                    "team": [
+                                        {
+                                            "@id": "60",
+                                            "name": "Employee 60",
+                                            "level": 5,
+                                            "age": 40,
+                                            "salary": 1600,
+                                            "team": [
+                                                {
+                                                    "@id": "120",
+                                                    "name": "Employee 120",
+                                                    "level": 6,
+                                                    "age": 20,
+                                                    "salary": 2200,
+                                                    "team": [
+                                                        {
+                                                            "@id": "240",
+                                                            "name": "Employee 240",
+                                                            "level": 7,
+                                                            "age": 20,
+                                                            "salary": 3400
+                                                        },
+                                                        {
+                                                            "@id": "241",
+                                                            "name": "Employee 241",
+                                                            "level": 7,
+                                                            "age": 21,
+                                                            "salary": 3410
+                                                        }
+                                                    ]
+                                                },
+                                                {
+                                                    "@id": "121",
+                                                    "name": "Employee 121",
+                                                    "level": 6,
+                                                    "age": 21,
+                                                    "salary": 2210,
+                                                    "team": [
+                                                        {
+                                                            "@id": "242",
+                                                            "name": "Employee 242",
+                                                            "level": 7,
+                                                            "age": 22,
+                                                            "salary": 3420
+                                                        },
+                                                        {
+                                                            "@id": "243",
+                                                            "name": "Employee 243",
+                                                            "level": 7,
+                                                            "age": 23,
+                                                            "salary": 3430
+                                                        }
+                                                    ]
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "@id": "61",
+                                            "name": "Employee 61",
+                                            "level": 5,
+                                            "age": 41,
+                                            "salary": 1610,
+                                            "team": [
+                                                {
+                                                    "@id": "122",
+                                                    "name": "Employee 122",
+                                                    "level": 6,
+                                                    "age": 22,
+                                                    "salary": 2220,
+                                                    "team": [
+                                                        {
+                                                            "@id": "244",
+                                                            "name": "Employee 244",
+                                                            "level": 7,
+                                                            "age": 24,
+                                                            "salary": 3440
+                                                        },
+                                                        {
+                                                            "@id": "245",
+                                                            "name": "Employee 245",
+                                                            "level": 7,
+                                                            "age": 25,
+                                                            "salary": 3450
+                                                        }
+                                                    ]
+                                                },
+                                                {
+                                                    "@id": "123",
+                                                    "name": "Employee 123",
+                                                    "level": 6,
+                                                    "age": 23,
+                                                    "salary": 2230,
+                                                    "team": [
+                                                        {
+                                                            "@id": "246",
+                                                            "name": "Employee 246",
+                                                            "level": 7,
+                                                            "age": 26,
+                                                            "salary": 3460
+                                                        },
+                                                        {
+                                                            "@id": "247",
+                                                            "name": "Employee 247",
+                                                            "level": 7,
+                                                            "age": 27,
+                                                            "salary": 3470
+                                                        }
+                                                    ]
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "@id": "31",
+                                    "name": "Employee 31",
+                                    "level": 4,
+                                    "age": 51,
+                                    "salary": 1310,
+                                    "team": [
+                                        {
+                                            "@id": "62",
+                                            "name": "Employee 62",
+                                            "level": 5,
+                                            "age": 42,
+                                            "salary": 1620,
+                                            "team": [
+                                                {
+                                                    "@id": "124",
+                                                    "name": "Employee 124",
+                                                    "level": 6,
+                                                    "age": 24,
+                                                    "salary": 2240,
+                                                    "team": [
+                                                        {
+                                                            "@id": "248",
+                                                            "name": "Employee 248",
+                                                            "level": 7,
+                                                            "age": 28,
+                                                            "salary": 3480
+                                                        },
+                                                        {
+                                                            "@id": "249",
+                                                            "name": "Employee 249",
+                                                            "level": 7,
+                                                            "age": 29,
+                                                            "salary": 3490
+                                                        }
+                                                    ]
+                                                },
+                                                {
+                                                    "@id": "125",
+                                                    "name": "Employee 125",
+                                                    "level": 6,
+                                                    "age": 25,
+                                                    "salary": 2250,
+                                                    "team": [
+                                                        {
+                                                            "@id": "250",
+                                                            "name": "Employee 250",
+                                                            "level": 7,
+                                                            "age": 30,
+                                                            "salary": 3500
+                                                        },
+                                                        {
+                                                            "@id": "251",
+                                                            "name": "Employee 251",
+                                                            "level": 7,
+                                                            "age": 31,
+                                                            "salary": 3510
+                                                        }
+                                                    ]
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "@id": "63",
+                                            "name": "Employee 63",
+                                            "level": 5,
+                                            "age": 43,
+                                            "salary": 1630,
+                                            "team": [
+                                                {
+                                                    "@id": "126",
+                                                    "name": "Employee 126",
+                                                    "level": 6,
+                                                    "age": 26,
+                                                    "salary": 2260,
+                                                    "team": [
+                                                        {
+                                                            "@id": "252",
+                                                            "name": "Employee 252",
+                                                            "level": 7,
+                                                            "age": 32,
+                                                            "salary": 3520
+                                                        },
+                                                        {
+                                                            "@id": "253",
+                                                            "name": "Employee 253",
+                                                            "level": 7,
+                                                            "age": 33,
+                                                            "salary": 3530
+                                                        }
+                                                    ]
+                                                },
+                                                {
+                                                    "@id": "127",
+                                                    "name": "Employee 127",
+                                                    "level": 6,
+                                                    "age": 27,
+                                                    "salary": 2270,
+                                                    "team": [
+                                                        {
+                                                            "@id": "254",
+                                                            "name": "Employee 254",
+                                                            "level": 7,
+                                                            "age": 34,
+                                                            "salary": 3540
+                                                        },
+                                                        {
+                                                            "@id": "255",
+                                                            "name": "Employee 255",
+                                                            "level": 7,
+                                                            "age": 35,
+                                                            "salary": 3550
+                                                        }
+                                                    ]
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

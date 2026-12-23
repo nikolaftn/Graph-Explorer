@@ -10,4 +10,7 @@ urlpatterns = [
         path("workspace/<str:workspace_id>/close/",
              views.close_workspace,
              name="close_workspace"),
+        path("workspace/<str:workspace_id>/search/", views.search_graph, name="search_graph"),
+        path("workspace/<str:workspace_id>/filter/",views.filter_graph,name="filter_graph"),
+        path("workspace/<str:workspace_id>/reset/",views.reset_graph,name="reset_graph")
 ]

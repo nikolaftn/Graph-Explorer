@@ -1,70 +1,21 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Graph Explorer</title>
-</head>
-<body>
-    <header>
-        <h1>Graph Explorer</h1>
-    </header>
+{% extends "explorer/base.html" %}
 
-    <nav>
-        {% for workspace in workspaces %}
-        <div>
-            <form action="{% url 'explorer:switch_workspace' workspace.id %}" method="POST">
-                {% csrf_token %}
-                <button type="submit">
-                    {{ workspace.name }} {{ forloop.counter }}
+{% block content %}
 
-                    {% if workspace.id == active_workspace.id %}
-                    (Active)
-                    {% endif %}
-                </button>
-            </form>
-            <form method="POST" action="{% url 'explorer:close_workspace' workspace.id %}">
-                {% csrf_token %}
-                <button type="submit">X</button>
-            </form>
-        </div>
-        {% empty %}
-        <p>No workspace available </p>
-        {% endfor %}
-    </nav>
-    
-    <form  method="POST">
-        {% csrf_token %}
-        <label for="source">Source</label>
-        <select name="source_id" id="source">
-            {% for source in sources %}
-            <option value="{{source.id}}">
-                {{ source.name }}
-            </option>
-            {% endfor %}
-        </select>
+     {% include "explorer/components/header.html" %}
 
-        <label for="visualizer"> Visualizer</label>
-        <select name="visualizer_id" id="visualizer">
-            {% for visualizer in visualizers %}
-            <option value="{{visualizer.id}}">
-                {{ visualizer.name }}
-            </option>
-            {% endfor %}
-        </select>
+    {% include "explorer/components/messages.html" %}
 
-        <button type="submit">Load Graph</button>
-    </form>
+    {% include "explorer/components/workspace_tabs.html" %}
 
-    {% if graph_html %}
-    <main>
-        {{ graph_html|safe }}
-    </main>
+    {% include "explorer/components/plugin_form.html" %}
+
+    {% if active_workspace %}
+
+        {% include "explorer/components/graph_controls.html" %}
+
+        {% include "explorer/components/main_view.html" %}
+
     {% endif %}
 
-    {% if error %}
-    <p>{{error}}</p>
-    {% endif %}
-    
-</body>
-</html>
+{% endblock %}

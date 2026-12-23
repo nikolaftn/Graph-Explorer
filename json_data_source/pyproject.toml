@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "graph-explorer-json-source"
+version = "0.1.0"
+description = "JSON data source plugin for Graph Explorer"
+requires-python = ">=3.10"
+dependencies = ["graph-explorer-api"]
+
+[project.entry-points."graph_explorer.data_sources"]
+json = "graph_explorer_json_source.plugin:JsonDataSource"
+
+[tool.setuptools.packages.find]
+where = ["src"] 
